@@ -1,16 +1,15 @@
 **# 2015-09-09 - Kick-off Team WebEx**
 Janet, Mike, Krzysztof, Carlos, Nonong
 (talked with John before and after)
-
-
-**# 2015-09-16 - Team WebEx**
-Janet, Mike, Carlos, Nonong
 Reviewed project goals and timeline from project description.  Reviewed project resources (salaries, travel, etc). 
 Janet will prepare a individualized letter to announce the commencement of the X-DOMES project and have a simple logo developed for the team's review.
 
+**# 2015-09-16 - Team WebEx**
+Janet, Mike, Carlos, Nonong
+
+
 Developed workspace on GitHub; populated by Carlos
            https://github.com/orgs/xdomes
-
 Discussed logos; Janet will send out link for comments and will make a decision based upon comments.
 Reminded team to read document regarding EarthCube Final Report from Dec 2014 
      http://earthcube.org/sites/default/files/doc-repository/EC-PPF-FINAL.pdf
