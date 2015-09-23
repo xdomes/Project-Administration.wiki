@@ -1,1 +1,0 @@
-This page not active. need to delete it.
