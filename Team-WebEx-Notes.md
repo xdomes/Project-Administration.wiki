@@ -14,3 +14,6 @@ Discussed logos; Janet will send out link for comments and will make a decision 
 Reminded team to read document regarding EarthCube Final Report from Dec 2014 
      http://earthcube.org/sites/default/files/doc-repository/EC-PPF-FINAL.pdf
 In particular, we have noted collaboration with the Building Block funded projects: BCUBE and GeoLINK.  Janet is also tentatively making plans to have a team meeting Nov 18-20, hosted at NCAR at Boulder CO by Mike Daniels, who is the lead PI for CHORDS.  So, please review at least those three building block descriptions.  We should also look at the others for synergies, overlaps and collaboration opportunities.
+
+**# 2015-09-23 - Team WebEx**
+Cancelled by Fredericks
