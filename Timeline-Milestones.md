@@ -14,11 +14,13 @@
 * conduct first annual face-to-face
      (when? where? who besides us? CHORDS? BCUBE? ESIP? ESIP-ES cluster?)
       (what should we accomplish there?)
+
 **# Q2:  12/1/15 - 2/29/16**
 * Gather feedback from collaborators 
 * Begin contacting sensor manufacturers present concept but focus on vocabulary development
 * Plan XDOMES within ESIP Environmental Sensor Cluster 
 * Review content requirements for sensor manufacturer software (sensorML generator)
+
 **# Q3:  3/1/16 - 5/31/16**
 * Begin planning for workshop at ESIP (week after July 4th)
 * EarthCube AllHands Meeting
@@ -31,11 +33,13 @@
 > Evaluation Materials: Report on sensor manufacturers participation and feedback, on data management facilities’ response to new content, and to brokering experience with BCUBE; report on Linked Data and SSN alignment activities; and lessons learned.
 
 **# Q1:  9/1/16 - 11/30/16 **
-* 
+ 
 **# Q2:  12/1/16 - 2/28/17 **
-*
+* AGU
+
 **# Q3:  3/1/17 - 5/31/17 **
 * EarthCube AllHands Meeting
+
 **# Q4:  6/1/17 - 8/31/17 **
 * ESIP Summer Meeting Workshop (July)
 * Wrap up report generation
