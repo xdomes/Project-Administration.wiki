@@ -14,12 +14,12 @@
 * conduct first annual face-to-face
      (when? where? who besides us? CHORDS? BCUBE? ESIP? ESIP-ES cluster?)
       (what should we accomplish there?)
-**# Q2:  12/1/15 - 2/29/16 **
+**# Q2:  12/1/15 - 2/29/16**
 * Gather feedback from collaborators 
 * Begin contacting sensor manufacturers present concept but focus on vocabulary development
 * Plan XDOMES within ESIP Environmental Sensor Cluster 
 * Review content requirements for sensor manufacturer software (sensorML generator)
-*## Q3:  3/1/16 - 5/31/16 **
+**# Q3:  3/1/16 - 5/31/16**
 * Begin planning for workshop at ESIP (week after July 4th)
 * EarthCube AllHands Meeting
 *## Q4:  6/1/16 - 8/31/16**
@@ -36,7 +36,7 @@
 *
 **# Q3:  3/1/17 - 5/31/17 **
 * EarthCube AllHands Meeting
-*## Q4:  6/1/17 - 8/31/17 **
+**# Q4:  6/1/17 - 8/31/17 **
 * ESIP Summer Meeting Workshop (July)
 * Wrap up report generation
 
