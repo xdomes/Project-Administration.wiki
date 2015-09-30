@@ -24,13 +24,13 @@ Logo;
 Please comment on scheduling a face-to-face meeting:  Dec 2-3, 2015, Boulder, CO
 (Nonong, Mike, Janet, Carlos,  ok)   Janet will make group at Mariott Residence Inn.
 
-We will discuss who will/should be included in our first face-to-face. And start the conversation about what we need to accomplish in a face-to-face.
+Participants:  Corinna; Don; Erin; DataONE (Matt Jones or https://www.dataone.org/organization/executive-team/dave-vieglais?); other EarthCube BB 
 
-Also, I need to add co-authors to the AGU abstract for anyone who is interested in participating this year.  I will present, unless someone wants to join me.
+Day 1:  meet each other (tasks & timing); discuss MMI/ORR/Q2O_model/OpenSensorHub; engaging sensor mfgrs;
+Day 2:  ESIP-EC and summer meeting; EarthCube BB (GeoLINK, CHORD) and DataONE collaboration; (more tasks & timing)
 
-I still haven't heard much (anything) from NSF about announcing and coordinating our IA awards.  The next EarthCube TAC meeting is 10/5 4pm EDT.
 
-Discuss any updates to the Q2O model (on github).
+I still haven't heard much (anything) from NSF about announcing and coordinating our BB & IA awards.  The next EarthCube TAC meeting is 10/5 4pm EDT.
 
 At some point, we need to do an assessment of others' activities that are going on regarding sensor metadata.   So tomorrow we will talk about this to start a list of other aligned projects. E.G., from an email today:"I am at the ODIP workshop in Paris, and we're talking about semantic markup for sensor data."  so if anyone else knows where our opportunities for collaboration exist, let's create a list.
 
