@@ -6,10 +6,10 @@
 **# Q1: 9/1 - 11/31/15**
 * Set up x-domes workspace (complete)
 * Announce project to project collaborators
-1. ESIP
-2. DataONE
-3. R2R/BCODMO/CUAHSI
-4. EarthCube BB: CHORDS/BCUBE/GeoLINK
+       1. ESIP
+       2. DataONE
+       3. R2R/BCODMO/CUAHSI
+       4. EarthCube BB: CHORDS/BCUBE/GeoLINK
 * update Q2O model (SWE 1.0 -> 2.0) focus on OEM/ConDEP files
 * conduct first annual face-to-face
      (when? where? who besides us? CHORDS? BCUBE? ESIP? ESIP-ES cluster?)
