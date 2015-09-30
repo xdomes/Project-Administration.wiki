@@ -13,16 +13,16 @@ Discussed logos; Janet will send out link for comments and will make a decision 
 Reminded team to read document regarding EarthCube Final Report from Dec 2014 
      http://earthcube.org/sites/default/files/doc-repository/EC-PPF-FINAL.pdf
 In particular, we have noted collaboration with the Building Block funded projects: BCUBE and GeoLINK.  Janet is also tentatively making plans to have a team meeting Nov 18-20, hosted at NCAR at Boulder CO by Mike Daniels, who is the lead PI for CHORDS.  So, please review at least those three building block descriptions.  We should also look at the others for synergies, overlaps and collaboration opportunities.
-Nonong secured xdomes.org and xdomes.net? 
+Nonong secured xdomes.org and xdomes.net (Network Solutions) holding for three years.
 
 **# 2015-09-23 - Team WebEx**
 Cancelled by Fredericks
 
 **# 2015-09-30 - Team WebEx**
 Logo;
-confirm domain names and who/where/cost?
 
 Please comment on scheduling a face-to-face meeting:  Dec 2-3, 2015, Boulder, CO
+(Nonong, Mike, Janet, Carlos,  ok)   Janet will make group at Mariott Residence Inn.
 
 We will discuss who will/should be included in our first face-to-face. And start the conversation about what we need to accomplish in a face-to-face.
 
